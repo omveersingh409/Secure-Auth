@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #4F46E5;
+  --color-secondary: #10B981;
+  --color-dark: #1F2937;
+  --color-light: #F3F4F6;
+}
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 font-sans antialiased;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-white/70 backdrop-blur-md border border-white/50 shadow-lg rounded-2xl;
+  }
+  .input-field {
+    @apply w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all bg-white/50 backdrop-blur-sm;
+  }
+  .btn-primary {
+    @apply w-full bg-primary text-white py-2 px-4 rounded-lg hover:bg-primary/90 transition-all font-semibold shadow-md;
+  }
+  .btn-secondary {
+    @apply w-full bg-secondary text-white py-2 px-4 rounded-lg hover:bg-secondary/90 transition-all font-semibold shadow-md;
+  }
+  
+  .gradient-bg {
+    @apply bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500;
+  }
+  .dashboard-gradient {
+    @apply bg-gradient-to-r from-blue-600 to-indigo-700;
+  }
+  .admin-gradient {
+    @apply bg-gradient-to-r from-red-600 to-pink-700;
+  }
+  .manager-gradient {
+    @apply bg-gradient-to-r from-purple-600 to-indigo-700;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1; 
+}
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1; 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8; 
+}
